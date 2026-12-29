@@ -1,0 +1,38 @@
+[
+  {
+    "authors": "Mark M. Wilde",
+    "title": "From Classical to Quantum Shannon Theory",
+    "url": "https://arxiv.org/abs/1106.1445v8",
+    "sections": "§§3.8 and 19.1–19.3"
+  },
+  {
+    "authors": "W. van Dam and P. Hayden",
+    "title": "Embezzling Entangled Quantum States",
+    "url": "https://arxiv.org/abs/quant-ph/0201041",
+    "role": "The borrowed resource must be returned approximately. Here only one target Bell pair is required and the initial block width is charged."
+  },
+  {
+    "authors": "M. A. Nielsen",
+    "title": "Conditions for a class of entanglement transformations",
+    "url": "https://arxiv.org/abs/quant-ph/9811053",
+    "role": "Majorization underlies ordered-rank constraints. The average-spectrum inequality used here is derived directly."
+  },
+  {
+    "authors": "E. Zanoni, T. Theurer and G. Gour",
+    "title": "Complete Characterization of Entanglement Embezzlement",
+    "url": "https://arxiv.org/abs/2303.17749",
+    "role": "Universal catalyst criteria and conversion distances have different quantifiers from the optimum joint overlap for one pair."
+  },
+  {
+    "authors": "arXiv:2609.26362",
+    "title": "Entanglement Embezzlement from Diffusive Hydrodynamics",
+    "url": "https://arxiv.org/abs/2609.26362",
+    "role": "Many-body dynamics provides a distinct source of broad log-rank profiles."
+  },
+  {
+    "authors": "R. Lin",
+    "title": "Entanglement Charge Cost",
+    "url": "https://github.com/GoGoKo699/Entanglement-Charge-Cost/blob/2853849790b7179f9b0c8138d68b59e851eb9e75/science/coherent_protocol.md",
+    "role": "The synchronized outcome technique is reused here. The independent-block smoothing estimate supplies the preparation tradeoff."
+  }
+]

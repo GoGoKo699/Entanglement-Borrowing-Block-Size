@@ -1,0 +1,14 @@
+# Borrowing entanglement from independent blocks
+
+**How large must independently prepared blocks be to supply a Bell pair and nearly return the entire borrowed state?** With N qubits per party and at most B per party in each pure block, the optimal joint infidelity is Θ(1/(NB)).
+
+Read README.md for the physical question and resource costs.
+For the theorem and its assumptions use science/model.md (A block constraint on the initial pure state).
+For derivations use science/proof.md (A coherent two-level shift).
+For the learning sequence use learning/README.md, M01 through M30.
+For attribution use references/RELATED_WORK.md and references/sources.json.
+Run python3 verification/check.py with Python 3.10 or later.
+
+At b=8 and K=16 the one-step shift would expand rank by 256/255 at s=64. The two-step construction gives scaled loss Kb² times infidelity about 4.73. Exact integer ranks and numerical overlaps check the construction, while the lower bound concerns all deterministic LOCC protocols.
+
+Reproduction instructions — verification/README.md
