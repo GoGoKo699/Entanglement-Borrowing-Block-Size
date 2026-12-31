@@ -12,3 +12,8 @@ Run python3 verification/check.py with Python 3.10 or later.
 At b=8 and K=16 the one-step shift would expand rank by 256/255 at s=64. The two-step construction gives scaled loss Kb² times infidelity about 4.73. Exact integer ranks and numerical overlaps check the construction, while the lower bound concerns all deterministic LOCC protocols.
 
 Reproduction instructions — verification/README.md
+
+## How much entanglement can a block catalyst lend?
+
+- [Argument and assumptions](science/many-pairs.md) — For m borrowed Bell pairs with 1 ≤ m ≤ N the negative log of optimal joint fidelity has order m²/(NB), giving both the vanishing-error boundary and exponential decay above it.
+- [Finite example](verification/check_many_pairs.py) — Checks the full-block withdrawal and prefix affinity inequality at small sizes. The large-deviation and repetition arguments are analytic.

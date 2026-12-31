@@ -51,3 +51,9 @@ The first twelve steps establish how the preparation constraint enters the conve
 | M30 | [Which preparation cost is certified?](../science/proof.md) | Join the converse and the three constructions uniformly. | M29 |
 
 [Overview](../README.md) · [Bibliography](../references/RELATED_WORK.md) · [Worked check](../verification/check.py)
+
+## How much entanglement can a block catalyst lend?
+
+Why does repeating a good one-pair protocol need an error metric that obeys the triangle inequality? Which metric supplies the correct power of m?
+
+[Starting result](../science/proof.md) · [Solution](../science/many-pairs.md) · [Finite example](../verification/check_many_pairs.py)
