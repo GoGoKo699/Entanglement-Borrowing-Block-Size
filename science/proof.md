@@ -51,3 +51,7 @@ For K<3 use one block with labels j=0,…,B−1 and amplitudes proportional to s
 For B≤2 use N independent qubit pairs with Schmidt amplitudes (cos θ_j,sin θ_j), θ_j=jπ/(4N), 1≤j≤N. Append a fresh product pair with angle zero. Locally shift each pair into the next catalyst slot and take the final Bell pair out. The overlap squared is cos(π/(4N))^(2N), giving loss O(1/N). This covers all widths and matches the [rank lower bound](model.md). Communication and circuit costs of the general synchronized construction may be large.
 
 [Model](model.md) · [Finite check](../verification/check.py) · [Learning guide](../learning/README.md) · [References](../references/RELATED_WORK.md)
+
+## How much entanglement can a block catalyst lend?
+
+For m borrowed Bell pairs with 1 ≤ m ≤ N the negative log of optimal joint fidelity has order m²/(NB), giving both the vanishing-error boundary and exponential decay above it. See the [derivation and assumptions](many-pairs.md).
